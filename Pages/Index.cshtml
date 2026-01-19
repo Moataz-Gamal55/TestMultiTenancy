@@ -1,0 +1,11 @@
+﻿@page
+@model IndexModel
+@inject IConnectionStringResolver ConnectionStringResolver
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p>Connection String: @ConnectionStringResolver.Resolve()</p>
+</div>

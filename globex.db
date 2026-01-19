@@ -1,0 +1,5 @@
+select * from sqlite_schema where type = 'table' order by name;
+
+select * from AspNetUsers
+
+select * from AspNetUserLogins
